@@ -7,6 +7,16 @@ export const getAllWisata = async (): Promise<Wisata[]> => {
     return response.data.data;
 };
 
+export const getWisataById = async (
+    id: number
+) => {
+    const { data } = await axiosInstance.get(
+        `/wisata/${id}`
+    );
+
+    return data.data;
+};
+
 export const createWisata = async (data: WisataFormData) => {
     const response = await axiosInstance.post(
         "/wisata",

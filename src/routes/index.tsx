@@ -9,14 +9,38 @@ import RatingIndex from "../pages/dashboard/rating/RatingIndex";
 import KriteriaIndex from "../pages/dashboard/kriteria/KriteriaIndex";
 import ProtectedRoutes from "./ProtectedRoutes";
 
+import MainLayout from "../layouts/MainLayout";
+import AuthLayout from "../layouts/AuthLayout";
+import HomePage from "../pages/HomePage";
+import DestinasiIndex from "../pages/DestinasiIndex";
+import DetailIndex from "../pages/DetailIndex";
+
 export const router = createBrowserRouter([
     {
-        path: "/",
-        element: <div>HOME</div>,
+        element: <MainLayout />,
+        children: [
+            {
+                path: "/",
+                element: <HomePage />,
+            },
+            {
+                path: "/destinasi",
+                element: <DestinasiIndex />,
+            },
+            {
+                path: "/detail/:id",
+                element: <DetailIndex />,
+            },
+        ],
     },
     {
-        path: "/login",
-        element: <LoginPage />,
+        element: <AuthLayout />,
+        children: [
+            {
+                path: "/login",
+                element: <LoginPage />,
+            },
+        ]
     },
     {
         element: <ProtectedRoutes />,

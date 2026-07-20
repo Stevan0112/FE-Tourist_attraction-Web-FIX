@@ -5,4 +5,6 @@ export interface Wisata {
     biaya: number;
     deskripsi: string;
     gambar: string;
+    avg_rating: number;
+    jumlah_review: number;
 }

@@ -15,3 +15,16 @@ export interface RatingDetail {
     popularitas: number;
     date: string;
 }
+
+export interface Rating {
+    rating_id:number;
+    id_tmpt_wst:number;
+    wahana:number;
+    kebersihan:number;
+    spot_foto:number;
+    popularitas:number;
+    review:string;
+    nama_penilai:string;
+    date:string;
+    rata_rata:number;
+}
