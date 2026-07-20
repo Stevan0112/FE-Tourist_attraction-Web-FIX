@@ -12,6 +12,7 @@ import ProtectedRoutes from "./ProtectedRoutes";
 import MainLayout from "../layouts/MainLayout";
 import AuthLayout from "../layouts/AuthLayout";
 import HomePage from "../pages/HomePage";
+import RecommendationPage from "../pages/RecommendationPage";
 import DestinasiIndex from "../pages/DestinasiIndex";
 import DetailIndex from "../pages/DetailIndex";
 
@@ -30,6 +31,10 @@ export const router = createBrowserRouter([
             {
                 path: "/detail/:id",
                 element: <DetailIndex />,
+            },
+            {
+                path: "/rekomendasi",
+                element: <RecommendationPage />,
             },
         ],
     },
