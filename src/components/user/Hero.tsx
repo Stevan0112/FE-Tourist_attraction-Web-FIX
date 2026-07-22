@@ -6,7 +6,7 @@ export default function Hero() {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
                 <div>
                     <p className="font-semibold text-orange-600">
-                        Kabupaten Tegal
+                        Jawa Tengah
                     </p>
 
                     <h1 className="text-6xl font-black leading-tight mt-4">

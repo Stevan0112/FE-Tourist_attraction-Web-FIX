@@ -53,7 +53,7 @@ export default function Sidebar() {
         <aside className="w-72 h-screen bg-orange-400 border-r-4 border-black flex flex-col shrink-0">
             <div className="p-6 border-b-4 border-black">
                 <h1 className="text-2xl font-black">
-                    Wisata Tegal
+                    Wisata Jateng
                 </h1>
 
                 <p className="text-sm">

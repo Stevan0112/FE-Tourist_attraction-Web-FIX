@@ -6,11 +6,11 @@ export default function Navbar() {
             <div className="max-w-7xl mx-auto h-20 px-8 flex items-center justify-between">
                 <div>
                     <h1 className="font-black text-2xl">
-                        Wisata Tegal
+                        Wisata Jateng
                     </h1>
 
                     <p className="text-sm">
-                        Jelajahi Kabupaten Tegal
+                        Jelajahi Jawa Tengah
                     </p>
                 </div>
 

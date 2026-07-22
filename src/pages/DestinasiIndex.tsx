@@ -34,7 +34,7 @@ export default function DestinasiIndex() {
         <section className="max-w-7xl mx-auto px-8 py-20">
             <div className="text-center">
                 <p className="font-semibold text-orange-600">
-                    Kabupaten Tegal
+                    Jawa Tengah
                 </p>
 
                 <h1 className="text-5xl font-black mt-2">

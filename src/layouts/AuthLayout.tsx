@@ -36,7 +36,7 @@ export default function AuthLayout() {
 
                         <div>
                             <h1 className="text-5xl font-black">
-                                Wisata Tegal
+                                Wisata Jateng
                             </h1>
 
                             <p className="mt-2 text-xl">
@@ -65,7 +65,7 @@ export default function AuthLayout() {
 
                         <span className="badge">
                             <MapPinned size={18}/>
-                            Kabupaten Tegal
+                            Se-Jawa Tengah
                         </span>
                     </div>
                 </section>
